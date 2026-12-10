@@ -1,0 +1,4 @@
+Model,Accuracy,Precision (macro),Recall,F1-Score
+Headline,0.705,0.704,0.706,0.704
+Short Description,0.612,0.64,0.612,0.616
+Headline + Description,0.773,0.78,0.774,0.775
