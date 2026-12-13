@@ -1,0 +1,9 @@
+City,Algorithm,Nodes expanded,Max frontier,Time (us),Peak memory (bytes)
+Las Vegas,A*,1.08,2.75,1.28,381.33
+Las Vegas,UCS,2.42,4.17,2.16,445.33
+Los Angeles,A*,1.56,2.33,1.5,386.67
+Los Angeles,UCS,2.22,2.44,1.74,399.11
+Phoenix,A*,1.38,4.25,2.19,427.0
+Phoenix,UCS,2.75,5.88,3.09,500.0
+San Diego,A*,1.5,1.5,1.31,364.0
+San Diego,UCS,1.5,1.5,1.19,364.0
