@@ -1,67 +1,67 @@
 City,Location,Algorithm,Path,Cost (one way),Nodes expanded,Max frontier,Time (us),Peak memory (bytes)
-Phoenix,Mesa,UCS,Phoenix -> Tempe -> Mesa,16,3,7,3.88,528
-Phoenix,Mesa,A*,Phoenix -> Tempe -> Mesa,16,2,6,3.81,496
-Phoenix,Scottsdale,UCS,Phoenix -> Scottsdale,12,2,5,2.04,472
-Phoenix,Scottsdale,A*,Phoenix -> Scottsdale,12,1,3,1.71,384
-Phoenix,Tempe,UCS,Phoenix -> Tempe,9,2,6,4.11,496
-Phoenix,Tempe,A*,Phoenix -> Tempe,9,1,4,2.77,400
-Phoenix,Chandler,UCS,Phoenix -> Tempe -> Chandler,19,4,7,4.19,536
-Phoenix,Chandler,A*,Phoenix -> Tempe -> Chandler,19,2,6,2.36,496
-Phoenix,Glendale,UCS,Phoenix -> Glendale,10,2,5,2.05,464
-Phoenix,Glendale,A*,Phoenix -> Glendale,10,1,4,1.45,400
-Phoenix,Peoria,UCS,Phoenix -> Glendale -> Peoria,17,3,6,2.66,512
-Phoenix,Peoria,A*,Phoenix -> Glendale -> Peoria,17,2,5,2.51,472
-Phoenix,Surprise,UCS,Phoenix -> Surprise,25,4,7,4.02,568
-Phoenix,Surprise,A*,Phoenix -> Surprise,25,1,3,1.27,384
-Phoenix,Avondale,UCS,Phoenix -> Avondale,15,2,4,1.8,424
-Phoenix,Avondale,A*,Phoenix -> Avondale,15,1,3,1.67,384
-Los Angeles,Burbank,UCS,Los Angeles -> Burbank,12,2,2,1.44,392
-Los Angeles,Burbank,A*,Los Angeles -> Burbank,12,1,2,1.04,368
-Los Angeles,Pasadena,UCS,Los Angeles -> Pasadena,11,1,3,1.13,384
-Los Angeles,Pasadena,A*,Los Angeles -> Pasadena,11,1,3,1.23,384
-Los Angeles,Santa Monica,UCS,Los Angeles -> Santa Monica,15,1,2,0.96,368
-Los Angeles,Santa Monica,A*,Los Angeles -> Santa Monica,15,1,2,1.59,368
-Los Angeles,Torrance,UCS,Los Angeles -> Long Beach -> Torrance,36,3,3,2.33,424
-Los Angeles,Torrance,A*,Los Angeles -> Long Beach -> Torrance,36,2,3,1.76,408
-Los Angeles,Long Beach,UCS,Los Angeles -> Long Beach,22,2,3,1.67,408
-Los Angeles,Long Beach,A*,Los Angeles -> Long Beach,22,1,3,1.27,384
-Los Angeles,Inglewood,UCS,Los Angeles -> Santa Monica -> Inglewood,40,3,2,1.88,400
-Los Angeles,Inglewood,A*,Los Angeles -> Santa Monica -> Inglewood,40,2,2,1.51,392
-Los Angeles,Glendale,UCS,Los Angeles -> Burbank -> Glendale,17,3,3,2.06,416
-Los Angeles,Glendale,A*,Los Angeles -> Burbank -> Glendale,17,2,2,1.48,392
-Los Angeles,West Covina,UCS,Los Angeles -> Pasadena -> West Covina,29,2,2,1.87,392
-Los Angeles,West Covina,A*,Los Angeles -> Pasadena -> West Covina,29,2,2,1.87,392
-Los Angeles,Norwalk,UCS,Los Angeles -> Long Beach -> Norwalk,47,3,2,2.35,408
-Los Angeles,Norwalk,A*,Los Angeles -> Long Beach -> Norwalk,47,2,2,1.72,392
-San Diego,La Jolla,UCS,San Diego -> La Jolla,20,1,2,1.04,368
-San Diego,La Jolla,A*,San Diego -> La Jolla,20,1,2,1.2,368
-San Diego,Chula Vista,UCS,San Diego -> Chula Vista,10,1,2,1.04,368
-San Diego,Chula Vista,A*,San Diego -> Chula Vista,10,1,2,1.48,368
-San Diego,Carlsbad,UCS,San Diego -> Chula Vista -> Carlsbad,25,2,1,1.21,360
-San Diego,Carlsbad,A*,San Diego -> Chula Vista -> Carlsbad,25,2,1,1.27,360
-San Diego,Escondido,UCS,San Diego -> La Jolla -> Escondido,45,2,1,1.48,360
-San Diego,Escondido,A*,San Diego -> La Jolla -> Escondido,45,2,1,1.29,360
-Las Vegas,Henderson,UCS,Las Vegas -> Henderson,16,3,6,3.24,504
-Las Vegas,Henderson,A*,Las Vegas -> Henderson,16,1,4,1.51,400
-Las Vegas,North Las Vegas,UCS,Las Vegas -> North Las Vegas,8,1,3,1.17,384
-Las Vegas,North Las Vegas,A*,Las Vegas -> North Las Vegas,8,1,3,1.29,384
-Las Vegas,Spring Valley,UCS,Las Vegas -> Spring Valley,11,3,6,2.66,512
-Las Vegas,Spring Valley,A*,Las Vegas -> Spring Valley,11,1,3,1.36,384
-Las Vegas,Paradise,UCS,Las Vegas -> Paradise,6,2,4,1.82,424
-Las Vegas,Paradise,A*,Las Vegas -> Paradise,6,1,4,1.74,400
-Las Vegas,Sunrise Manor,UCS,Las Vegas -> Sunrise Manor,9,2,4,1.94,424
-Las Vegas,Sunrise Manor,A*,Las Vegas -> Sunrise Manor,9,1,3,1.31,384
-Las Vegas,Enterprise,UCS,Las Vegas -> Enterprise,14,3,4,2.48,440
-Las Vegas,Enterprise,A*,Las Vegas -> Enterprise,14,1,3,1.23,384
-Las Vegas,Boulder City,UCS,Las Vegas -> Boulder City,32,4,6,3.26,552
-Las Vegas,Boulder City,A*,Las Vegas -> Boulder City,32,1,2,1.05,368
-Las Vegas,Whitney,UCS,Las Vegas -> Whitney,12,2,4,1.81,432
-Las Vegas,Whitney,A*,Las Vegas -> Whitney,12,1,2,1.04,368
-Las Vegas,Winchester,UCS,Las Vegas -> Winchester,6,2,4,2.08,432
-Las Vegas,Winchester,A*,Las Vegas -> Winchester,6,1,2,1.03,368
-Las Vegas,Summerlin South,UCS,Las Vegas -> Summerlin South,14,1,1,0.9,344
-Las Vegas,Summerlin South,A*,Las Vegas -> Summerlin South,14,1,1,0.83,344
-Las Vegas,Blue Diamond,UCS,Las Vegas -> Blue Diamond,24,3,4,2.32,456
-Las Vegas,Blue Diamond,A*,Las Vegas -> Blue Diamond,24,1,2,1.1,368
-Las Vegas,Nellis AFB,UCS,Las Vegas -> Sunrise Manor -> Nellis AFB,17,3,4,2.28,440
-Las Vegas,Nellis AFB,A*,Las Vegas -> Sunrise Manor -> Nellis AFB,17,2,4,1.93,424
+Phoenix,Mesa,UCS,Phoenix -> Tempe -> Mesa,16,3,7,4.67,528
+Phoenix,Mesa,A*,Phoenix -> Tempe -> Mesa,16,2,6,2.94,496
+Phoenix,Scottsdale,UCS,Phoenix -> Scottsdale,12,2,5,2.46,472
+Phoenix,Scottsdale,A*,Phoenix -> Scottsdale,12,1,3,1.49,384
+Phoenix,Tempe,UCS,Phoenix -> Tempe,9,2,6,4.42,496
+Phoenix,Tempe,A*,Phoenix -> Tempe,9,1,4,2.1,400
+Phoenix,Chandler,UCS,Phoenix -> Tempe -> Chandler,19,4,7,9.3,536
+Phoenix,Chandler,A*,Phoenix -> Tempe -> Chandler,19,2,6,2.98,496
+Phoenix,Glendale,UCS,Phoenix -> Glendale,10,2,5,8.5,464
+Phoenix,Glendale,A*,Phoenix -> Glendale,10,1,4,1.73,400
+Phoenix,Peoria,UCS,Phoenix -> Glendale -> Peoria,17,3,6,5.05,512
+Phoenix,Peoria,A*,Phoenix -> Glendale -> Peoria,17,2,5,5.05,472
+Phoenix,Surprise,UCS,Phoenix -> Surprise,25,4,7,4.11,568
+Phoenix,Surprise,A*,Phoenix -> Surprise,25,1,3,1.47,384
+Phoenix,Avondale,UCS,Phoenix -> Avondale,15,2,4,2.14,424
+Phoenix,Avondale,A*,Phoenix -> Avondale,15,1,3,1.52,384
+Los Angeles,Burbank,UCS,Los Angeles -> Burbank,12,2,2,1.76,392
+Los Angeles,Burbank,A*,Los Angeles -> Burbank,12,1,2,1.24,368
+Los Angeles,Pasadena,UCS,Los Angeles -> Pasadena,11,1,3,1.4,384
+Los Angeles,Pasadena,A*,Los Angeles -> Pasadena,11,1,3,1.58,384
+Los Angeles,Santa Monica,UCS,Los Angeles -> Santa Monica,15,1,2,1.16,368
+Los Angeles,Santa Monica,A*,Los Angeles -> Santa Monica,15,1,2,1.25,368
+Los Angeles,Torrance,UCS,Los Angeles -> Long Beach -> Torrance,36,3,3,2.49,424
+Los Angeles,Torrance,A*,Los Angeles -> Long Beach -> Torrance,36,2,3,2.14,408
+Los Angeles,Long Beach,UCS,Los Angeles -> Long Beach,22,2,3,1.96,408
+Los Angeles,Long Beach,A*,Los Angeles -> Long Beach,22,1,3,1.49,384
+Los Angeles,Inglewood,UCS,Los Angeles -> Santa Monica -> Inglewood,40,3,2,2.3,400
+Los Angeles,Inglewood,A*,Los Angeles -> Santa Monica -> Inglewood,40,2,2,2.38,392
+Los Angeles,Glendale,UCS,Los Angeles -> Burbank -> Glendale,17,3,3,2.63,416
+Los Angeles,Glendale,A*,Los Angeles -> Burbank -> Glendale,17,2,2,1.9,392
+Los Angeles,West Covina,UCS,Los Angeles -> Pasadena -> West Covina,29,2,2,1.75,392
+Los Angeles,West Covina,A*,Los Angeles -> Pasadena -> West Covina,29,2,2,2.01,392
+Los Angeles,Norwalk,UCS,Los Angeles -> Long Beach -> Norwalk,47,3,2,2.49,408
+Los Angeles,Norwalk,A*,Los Angeles -> Long Beach -> Norwalk,47,2,2,1.89,392
+San Diego,La Jolla,UCS,San Diego -> La Jolla,20,1,2,1.47,368
+San Diego,La Jolla,A*,San Diego -> La Jolla,20,1,2,1.34,368
+San Diego,Chula Vista,UCS,San Diego -> Chula Vista,10,1,2,1.23,368
+San Diego,Chula Vista,A*,San Diego -> Chula Vista,10,1,2,1.31,368
+San Diego,Carlsbad,UCS,San Diego -> Chula Vista -> Carlsbad,25,2,1,4.45,360
+San Diego,Carlsbad,A*,San Diego -> Chula Vista -> Carlsbad,25,2,1,2.57,360
+San Diego,Escondido,UCS,San Diego -> La Jolla -> Escondido,45,2,1,1.9,360
+San Diego,Escondido,A*,San Diego -> La Jolla -> Escondido,45,2,1,1.57,360
+Las Vegas,Henderson,UCS,Las Vegas -> Henderson,16,3,6,3.62,504
+Las Vegas,Henderson,A*,Las Vegas -> Henderson,16,1,4,2.33,400
+Las Vegas,North Las Vegas,UCS,Las Vegas -> North Las Vegas,8,1,3,1.76,384
+Las Vegas,North Las Vegas,A*,Las Vegas -> North Las Vegas,8,1,3,1.62,384
+Las Vegas,Spring Valley,UCS,Las Vegas -> Spring Valley,11,3,6,3.63,512
+Las Vegas,Spring Valley,A*,Las Vegas -> Spring Valley,11,1,3,1.97,384
+Las Vegas,Paradise,UCS,Las Vegas -> Paradise,6,2,4,7.03,424
+Las Vegas,Paradise,A*,Las Vegas -> Paradise,6,1,4,4.0,400
+Las Vegas,Sunrise Manor,UCS,Las Vegas -> Sunrise Manor,9,2,4,4.73,424
+Las Vegas,Sunrise Manor,A*,Las Vegas -> Sunrise Manor,9,1,3,1.52,384
+Las Vegas,Enterprise,UCS,Las Vegas -> Enterprise,14,3,4,2.82,440
+Las Vegas,Enterprise,A*,Las Vegas -> Enterprise,14,1,3,1.93,384
+Las Vegas,Boulder City,UCS,Las Vegas -> Boulder City,32,4,6,3.99,552
+Las Vegas,Boulder City,A*,Las Vegas -> Boulder City,32,1,2,1.7,368
+Las Vegas,Whitney,UCS,Las Vegas -> Whitney,12,2,4,2.4,432
+Las Vegas,Whitney,A*,Las Vegas -> Whitney,12,1,2,1.29,368
+Las Vegas,Winchester,UCS,Las Vegas -> Winchester,6,2,4,2.29,432
+Las Vegas,Winchester,A*,Las Vegas -> Winchester,6,1,2,1.3,368
+Las Vegas,Summerlin South,UCS,Las Vegas -> Summerlin South,14,1,1,0.99,344
+Las Vegas,Summerlin South,A*,Las Vegas -> Summerlin South,14,1,1,1.21,344
+Las Vegas,Blue Diamond,UCS,Las Vegas -> Blue Diamond,24,3,4,2.94,456
+Las Vegas,Blue Diamond,A*,Las Vegas -> Blue Diamond,24,1,2,1.58,368
+Las Vegas,Nellis AFB,UCS,Las Vegas -> Sunrise Manor -> Nellis AFB,17,3,4,3.17,440
+Las Vegas,Nellis AFB,A*,Las Vegas -> Sunrise Manor -> Nellis AFB,17,2,4,2.82,424
